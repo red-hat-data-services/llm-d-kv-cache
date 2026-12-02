@@ -513,8 +513,9 @@ python-dotenv==1.2.2 ; (platform_machine == 'aarch64' and sys_platform == 'linux
 python-json-logger==4.1.0 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
     --hash=sha256:abb84fffb27c694c7c5b425c4d365685651ae020ebccdd559bf5f60e0ab9c935
     # via vllm
-python-multipart==0.0.26 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
-    --hash=sha256:472647d1988a9678fc9bc992fdcb72121b5a11ed0d4d4f79a8a1a334a996fc41
+python-multipart==0.0.32; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
+    --hash=sha256:be54b7f3fa167bb83e4fcd936b887b708f4e57fe75911c02aebf53efaf8d938e \
+    --hash=sha256:ff6d3f776f16878c894e52e107296ffc890e913c611b1a4ec6c44e2821fe2e23
     # via
     #   fastapi
     #   mcp

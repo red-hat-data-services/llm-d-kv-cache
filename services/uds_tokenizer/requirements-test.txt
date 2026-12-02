@@ -54,8 +54,9 @@ cbor2==5.9.0 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (p
     --hash=sha256:8f5f586b082d3f61b5122cf165e4713fc826ef2688427f27516d2464a190c0db \
     --hash=sha256:fc737cc8219be1cb2dbd126cf7c518df093ef57574d70797e05951b13810c565
     # via vllm
-certifi==2026.2.25 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
-    --hash=sha256:89b205c5656277a076916d355623beb9922d01b1faa8a71292ddbb2772267334
+certifi==2026.10.19; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
+    --hash=sha256:035c1e85572b141bf1c3a3eff0e33a8eb74917522f2559075ff8d2fea780a1ae \
+    --hash=sha256:42d35340cc5b9ba78e818ddbff0c5b1c2b779de448a340fd1b989f5fa8670e1b
     # via
     #   httpcore
     #   httpx

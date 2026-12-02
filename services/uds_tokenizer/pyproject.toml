@@ -7,7 +7,7 @@ dependencies = [
     "vllm==0.18.0+rhaiv.4",
     "pydantic>=2.12.0",
     "shortuuid>=1.0.13",
-    "transformers>=4.57.0,<5",
+    "transformers>=5.11,<6",
     "safetensors>=0.7.0",
     "Jinja2>=3.1.6",
     "huggingface-hub>=0.36.0",

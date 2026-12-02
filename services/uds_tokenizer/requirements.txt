@@ -285,7 +285,7 @@ mcp==1.27.0 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (pl
 mdurl==0.1.2 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
     --hash=sha256:6d8be534d152bbbbd9e3866e8addbacae1fb09801f0436469909c7295ae89f6e
     # via markdown-it-py
-mistral-common==1.11.0 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
+mistral-common==1.11.3 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
     --hash=sha256:94662c357c5c0874529a4c4d4854f35c3b191acca808003547ffa77caa74e258
     # via vllm
 model-hosting-container-standards==0.1.14 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
@@ -742,3 +742,6 @@ yarl==1.23.0 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (p
 zipp==3.23.1 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
     --hash=sha256:cd42f70222f403c6381c170e7e5744fd5fb0ec91aed2c42987c20e82ceae7df5
     # via importlib-metadata
+mistral_common==1.11.3; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
+    --hash=sha256:6437e128fc8a307318440839ca14ddf2e8060056b062233ec0db10352651374c \
+    --hash=sha256:dbfcef9d0c892727ee08a080f0c1039baed5430b291f5425ffd88892bf09e52c

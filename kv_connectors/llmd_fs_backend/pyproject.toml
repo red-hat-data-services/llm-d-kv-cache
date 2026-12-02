@@ -31,7 +31,7 @@ llmd_fs_backend = ["*.so"]
 
 [project.optional-dependencies]
 dev = [
-    "vllm==0.18.1",
+    "vllm==0.32.0",
     "pytest",
     "black",
     "ruff",

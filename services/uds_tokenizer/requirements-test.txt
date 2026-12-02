@@ -291,8 +291,9 @@ mdurl==0.1.2 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (p
 mistral-common==1.11.0 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
     --hash=sha256:94662c357c5c0874529a4c4d4854f35c3b191acca808003547ffa77caa74e258
     # via vllm
-model-hosting-container-standards==0.1.14 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
-    --hash=sha256:1b999860dd469102ec886bd51b6b6a816f840d65ed32ac622cb5fb3b68f799a4
+model-hosting-container-standards==0.1.15; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
+    --hash=sha256:849e08c4732203ee861c8c24966b4e916ea4420fa324b430f7f74a1e1fe8811a \
+    --hash=sha256:ae8dd74d3250545c14f0a7068186c7b0f0ab6563d31e7137f556b6b660c8a6a9
     # via vllm
 mpmath==1.3.0 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
     --hash=sha256:3f99b96490a257d46c5213e4477034871c604571ed7bee5904aea43983838862

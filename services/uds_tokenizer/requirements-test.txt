@@ -616,8 +616,9 @@ sniffio==1.3.1 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or 
 sse-starlette==3.3.4 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
     --hash=sha256:989e06143d625db8ba266b8ed210877e19dd3c3400d65ddc6d144a2ad522a219
     # via mcp
-starlette==0.52.1 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
-    --hash=sha256:15cab9abd470878d821725fb268a3faa4afb15d9c1dcede7ea1ff463feb50188
+starlette==1.3.1; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
+    --hash=sha256:05d0213193f2fbaae60e2ecb593b4add4262ad4e46536b54abe36f11a71724e0 \
+    --hash=sha256:c7372aae11c3c3f26a42df7bd626cec2f47d03483d261d369516a615a53714c6
     # via
     #   fastapi
     #   mcp

@@ -479,8 +479,9 @@ pydantic-extra-types==2.11.2 ; (platform_machine == 'aarch64' and sys_platform =
     # via
     #   fastapi
     #   mistral-common
-pydantic-settings==2.13.1 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
-    --hash=sha256:85798431ba8a6017d2a108b7a0b31db17c150018977a04c6aa7f1c08683836aa
+pydantic-settings==2.14.2; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
+    --hash=sha256:a20c97b37910b6550d5ea50fbcc2d4187defe58cd57070b73863d069419c9440 \
+    --hash=sha256:c19dd64b19097f1de80184f0cc7b0272a13ae6e170cbf240a3e27e381ed14a5f
     # via
     #   fastapi
     #   mcp

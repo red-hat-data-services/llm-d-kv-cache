@@ -13,7 +13,7 @@
 # limitations under the License.
 
 # Go build stage
-FROM registry.access.redhat.com/ubi9/go-toolset:1.27.3-1794518352@sha256:4053e919374d739ee6b0007e412d89256b0bd065e0bc690c2b3905bbaab6500e AS go-builder
+FROM registry.access.redhat.com/ubi9/go-toolset:1.27.4-1796230037@sha256:4759297bd367dcb2c87c17178049b1c09237ded9ac3b4e43a2b6fec243de225a AS go-builder
 
 ARG TARGETOS
 ARG TARGETARCH
@@ -40,7 +40,7 @@ RUN GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build \
     ./cmd/pvc-evictor
 
 # Runtime stage
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1794497468@sha256:9aca95ae4e261eab848dc6abdfd08eb4c2453944232021245b2e3108eb25ae18
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.8-1794221216@sha256:d638f3b49b79575329aacdae2739f954effe2467c12147711e73445c4fc97819
 
 WORKDIR /
 

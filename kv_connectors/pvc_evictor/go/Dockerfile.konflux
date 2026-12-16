@@ -13,7 +13,7 @@
 # limitations under the License.
 
 # Go build stage
-FROM registry.access.redhat.com/ubi9/go-toolset:1.27.4-1797222830@sha256:c789b3c990cffaea55fed05bbcbb878d678d59cb3cb0c2e679c7e39430add291 AS go-builder
+FROM registry.access.redhat.com/ubi9/go-toolset:1.27.5-1797422671@sha256:73d40ef321e7988682000288b40c1b1406cd743267ab1653148117ab1a30f1cb AS go-builder
 
 ARG TARGETOS
 ARG TARGETARCH
